@@ -1,0 +1,63 @@
+body{
+    font-family: 'Montserrat', sans-serif;
+}
+
+.first{
+    background-image: url(./media/bg-1.jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    
+}
+
+.second{
+    background-color: rgb(43, 30, 74);
+}
+
+.calendar-form{
+    font-size: 50px;
+    margin-right: 20px;
+    background-color: yellow;
+    border-radius: 50%;
+    padding: 10px 20px;
+}
+
+
+
+.section3-custom{
+    min-height: 100vh;
+    background-image: url(./media/bg-2.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;   /* fa scendere il form */
+    padding-bottom: 80px;    /* distanza dal fondo */
+}
+
+.form-custom{
+    background-color: rgb(43, 30, 74);
+    padding: 70px 20px;
+    border-radius: 20px;
+}
+
+
+
+.fourth{
+    background-color: rgb(43, 30, 74);
+    padding: 60px 0;
+}
+
+.logo-fourth{
+    max-width: 280px;
+}
+
+.five{
+    background-image: url(./media/bg-3.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+}
+
+.speaker-img{
+    max-width: 350px;
+}
